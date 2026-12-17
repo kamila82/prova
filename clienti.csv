@@ -1,0 +1,6 @@
+cliente_id,nome_completo,email,citta,data_iscrizione
+C001,Anna Rossi,anna.rossi@email.it,Milano,2025-03-15
+C002,Luca Bianchi,luca.bianchi@email.it,Roma,2025-06-20
+C003,Giulia Verdi,giulia.verdi@email.it,Torino,2024-11-02
+C004,Marco Neri,marco.neri@email.it,Bologna,2026-01-10
+C005,Sara Conti,sara.conti@email.it,Firenze,2025-09-08

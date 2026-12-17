@@ -1,0 +1,6 @@
+ordine_id,cliente_id,importo,stato,data_ordine
+101,Anna,150.50,completato,2026-12-01
+102,Marco,-20.00,completato,2026-12-02
+103,Luca,89.90,annullato,2026-12-02
+104,,300.00,in_attesa,2026-12-03
+105,Giulia,45.00,sconosciuto,2026-12-04
